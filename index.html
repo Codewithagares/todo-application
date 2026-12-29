@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+</head>
+<body>
+  <header>
+    <h1>My Daily Tasks</h1>
+    <p>Organize and track your day</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Add a Task</h2>
+      <form class="task-form">
+        <div class="field">
+          <label for="task-title">Task title</label>
+          <input type="text" id="task-title" placeholder="Enter a task">
+        </div>
+        <div class="field">
+          <label for="due-date">Due date</label>
+          <input type="date" id="due-date">
+        </div>
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority">
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button type="button" class="add-btn">Add Task</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Filter Tasks</h2>
+      <div class="filters">
+        <button type="button" class="active">All</button>
+        <button type="button">Active</button>
+        <button type="button">Completed</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Task List</h2>
+      <ul class="task-list">
+        <li class="task">
+          <input type="checkbox" id="task1">
+          <label for="task1" class="title">Finish MERN exercise</label>
+          <span class="priority high">High</span>
+          <time datetime="2027-01-02">2 Jan 2027</time>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+        <li class="task">
+          <input type="checkbox" id="task2" checked>
+          <label for="task2" class="title">Buy groceries</label>
+          <span class="priority low">Low</span>
+          <time datetime="2026-12-30">30 Dec 2026</time>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+        <li class="task">
+          <input type="checkbox" id="task3">
+          <label for="task3" class="title">Practice Flexbox</label>
+          <span class="priority medium">Medium</span>
+          <time datetime="2027-01-03">3 Jan 2027</time>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+        <li class="task">
+          <input type="checkbox" id="task4" checked>
+          <label for="task4" class="title">Pay internet bill</label>
+          <span class="priority high">High</span>
+          <time datetime="2026-12-31">31 Dec 2026</time>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+        <li class="task">
+          <input type="checkbox" id="task5">
+          <label for="task5" class="title">Read for 30 minutes</label>
+          <span class="priority low">Low</span>
+          <time datetime="2027-01-04">4 Jan 2027</time>
+          <button type="button" class="edit-btn">Edit</button>
+          <button type="button" class="delete-btn">Delete</button>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My Daily Tasks</p>
+  </footer>
+</body>
+</html>
