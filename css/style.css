@@ -157,3 +157,52 @@ footer {
   padding: 20px;
   color: #475569;
 }
+/* Tablet */
+@media (min-width: 601px) and (max-width: 900px) {
+  .task-form {
+    flex-wrap: wrap;
+  }
+
+  .field:first-child {
+    flex: 1 1 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  header {
+    padding: 24px 16px;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  .task-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .field {
+    flex: none;
+  }
+
+  .task {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .title {
+    flex: 1 1 calc(100% - 40px);
+  }
+
+  .task time {
+    margin-right: auto;
+    font-size: 14px;
+  }
+
+  .task button {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+}
